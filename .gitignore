@@ -1,0 +1,9 @@
+node_modules/
+.next/
+*.log
+.env*
+!.env.example
+# Runtime data (personal details and password hash)
+data/enquiries.json
+data/admin-auth.json
+data/*.tmp

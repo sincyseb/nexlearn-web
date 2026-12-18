@@ -1,0 +1,577 @@
+{
+  "siteSettings": {
+    "brandName": "NexLearn",
+    "websiteDescription": "NexLearn delivers structured, practical training in ERPNext Functional Consulting and Frappe/ERPNext Software Development for career builders and industry professionals.",
+    "hero": {
+      "heading": "Master New Skills. Build Your Future.",
+      "supportingText": "Learn industry-relevant skills, work on practical projects, and prepare yourself for real-world career opportunities.",
+      "brandLine": "Learn. Build. Implement. Grow.",
+      "primaryCtaLabel": "Explore Courses",
+      "primaryCtaHref": "/courses",
+      "secondaryCtaLabel": "Start Your Learning Journey",
+      "secondaryCtaHref": "/#learning-journey",
+      "heroImageUrl": "/src/assets/images/hero_nexlearn_erp_1797411522978.jpg"
+    },
+    "aboutErpNext": {
+      "heading": "Why ERPNext Matters in Modern Business Operations",
+      "whatIsErpNext": "ERPNext is a comprehensive, open-source Enterprise Resource Planning platform built on the Frappe Framework. Organizations use it to manage accounting, inventory, purchasing, sales, manufacturing, human resources, and customer relationships within one unified web application.",
+      "howErpSupportsBusiness": "Rather than maintaining disconnected spreadsheets and separate departmental tools, an ERP system establishes a single source of truth. Every purchase order, stock movement, invoice, and payroll entry updates financial ledgers and operational reports in real time.",
+      "howErpNextConnects": "ERPNext connects cross-functional workflows natively—linking CRM leads to quotations, sales orders to material planning and delivery notes, and timesheets directly to project billing and general ledger accounts.",
+      "whySkillsValuable": "Organizations adopting open-source ERP software need professionals who understand both business processes and system architecture. Developing practical ERPNext functional configuration and Frappe development skills prepares learners for implementation, consulting, and engineering roles.",
+      "diagramImageUrl": "/src/assets/images/about_erpnext_connected_1797411523676.jpg",
+      "connectedModules": [
+        {
+          "name": "Accounting & Finance",
+          "summary": "Chart of accounts, multi-currency journals, invoicing, taxation, and financial statements."
+        },
+        {
+          "name": "Supply Chain & Stock",
+          "summary": "Warehouse hierarchy, batch/serial tracking, procurement cycles, and automated reorder rules."
+        },
+        {
+          "name": "Manufacturing & BOM",
+          "summary": "Multi-level Bills of Materials, work orders, routing operations, and capacity planning."
+        },
+        {
+          "name": "HR & Payroll",
+          "summary": "Employee lifecycle, attendance tracking, leave policies, salary structures, and compliance."
+        },
+        {
+          "name": "CRM & Sales Pipeline",
+          "summary": "Lead capture, opportunity tracking, customer quotations, and order fulfillment."
+        },
+        {
+          "name": "Custom Frappe Apps",
+          "summary": "DocTypes, Python server scripts, REST APIs, webhooks, and custom reporting."
+        }
+      ]
+    },
+    "placementAssistance": {
+      "heading": "Structured Career & Placement Assistance",
+      "disclaimerTitle": "Placement Assistance – Not a Guarantee",
+      "disclaimerBody": "NexLearn provides dedicated career preparation and employer introduction support. Employment outcomes depend strictly on each learner's demonstrated skills, project portfolio, interview performance, and employer selection decisions. NexLearn does not promise or guarantee job placement.",
+      "items": [
+        {
+          "title": "Resume Building",
+          "description": "Structure technical and functional resumes around completed ERPNext implementation cases, configured modules, and custom Frappe repositories.",
+          "icon": "FileText"
+        },
+        {
+          "title": "Interview Preparation",
+          "description": "Practice scenario-based functional consulting walkthroughs, database schema questions, and Frappe API troubleshooting with structured feedback.",
+          "icon": "MessageSquare"
+        },
+        {
+          "title": "Internship Support",
+          "description": "Receive guidance on applying to ERP implementation partners, open-source contributors, and technology teams seeking junior talent.",
+          "icon": "Briefcase"
+        },
+        {
+          "title": "Job Opportunity Guidance",
+          "description": "Access curated job-search strategies, role readiness checklists, and guidance for targeting functional analyst and developer positions.",
+          "icon": "Compass"
+        }
+      ]
+    },
+    "whoCanJoin": {
+      "heading": "Who Can Join NexLearn",
+      "description": "Our programmes are structured for learners entering the ERP ecosystem as well as practitioners formalizing their implementation or engineering expertise.",
+      "groups": [
+        {
+          "title": "Students & Recent Graduates",
+          "description": "Commerce, management, computer science, and engineering learners building practical enterprise software experience before entering the job market.",
+          "icon": "GraduationCap"
+        },
+        {
+          "title": "Working Professionals",
+          "description": "Accountants, operations coordinators, support engineers, and web developers transitioning into ERPNext consulting or Frappe engineering.",
+          "icon": "Briefcase"
+        },
+        {
+          "title": "Business Owners",
+          "description": "Founders and operations leads evaluating or overseeing ERPNext adoption who want firsthand mastery of workflows, permissions, and reporting.",
+          "icon": "Building2"
+        },
+        {
+          "title": "ERP & Technology Enthusiasts",
+          "description": "Self-driven learners interested in open-source enterprise architecture, business process modeling, and full-stack Python/JavaScript systems.",
+          "icon": "Cpu"
+        }
+      ]
+    },
+    "benefits": {
+      "heading": "How You Learn at NexLearn",
+      "items": [
+        {
+          "title": "Practical Learning",
+          "description": "Move directly beyond slide decks into live ERPNext instances, configuring ledgers, warehouses, workflows, and server scripts.",
+          "icon": "Wrench"
+        },
+        {
+          "title": "Industry-Relevant Skills",
+          "description": "Curriculum aligned with the actual modules, customization patterns, and integration standards used by ERP implementation teams.",
+          "icon": "Layers"
+        },
+        {
+          "title": "Hands-On Projects",
+          "description": "Build and document end-to-end capstone deployments that demonstrate real operational problem solving.",
+          "icon": "FolderGit2"
+        },
+        {
+          "title": "Real Business Scenarios",
+          "description": "Solve multi-department cases covering procurement-to-pay, order-to-cash, manufacturing BOMs, and custom approval chains.",
+          "icon": "GitBranch"
+        },
+        {
+          "title": "Career Preparation",
+          "description": "Translate project work into clear technical documentation, portfolio artifacts, and interview-ready case explanations.",
+          "icon": "TrendingUp"
+        },
+        {
+          "title": "Verified Guidance",
+          "description": "Cohort sessions and code or configuration reviews led by verified practitioners assigned through our approved instructional roster.",
+          "icon": "ShieldCheck"
+        }
+      ]
+    },
+    "finalCta": {
+      "heading": "Ready to Build Your Future?",
+      "description": "Take the next step towards developing practical, industry-relevant skills.",
+      "buttonLabel": "Enquire Now",
+      "buttonHref": "/enquire"
+    },
+    "contact": {
+      "email": "admissions@nexlearn.edu",
+      "phone": "+91 80 4120 7890",
+      "whatsapp": "+91 98450 78901",
+      "address": "2nd Floor, Indiranagar Tech Hub, 100 Feet Road, Bengaluru 560038",
+      "socialLinks": [
+        {
+          "platform": "LinkedIn",
+          "url": "https://www.linkedin.com"
+        },
+        {
+          "platform": "GitHub",
+          "url": "https://github.com"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com"
+        }
+      ]
+    },
+    "footer": {
+      "navigationLinks": [
+        { "label": "Home", "href": "/" },
+        { "label": "About", "href": "/about" },
+        { "label": "Courses", "href": "/courses" },
+        { "label": "Learning Journey", "href": "/#learning-journey" },
+        { "label": "Enquire Now", "href": "/enquire" }
+      ],
+      "copyrightText": "© 2026 NexLearn Educational Training. All rights reserved."
+    },
+    "approvedFaculty": []
+  },
+  "roadmapMilestones": [
+    {
+      "_id": "milestone-1",
+      "order": 1,
+      "title": "Foundational Understanding",
+      "description": "Grasp core ERP architecture, organizational structures, DocTypes, and cross-departmental data flows.",
+      "icon": "BookOpen"
+    },
+    {
+      "_id": "milestone-2",
+      "order": 2,
+      "title": "Guided Module Labs",
+      "description": "Configure live accounting, inventory, procurement, and Frappe development environments step by step.",
+      "icon": "Terminal"
+    },
+    {
+      "_id": "milestone-3",
+      "order": 3,
+      "title": "Real Business Scenarios",
+      "description": "Model multi-step approval workflows, GST/tax rules, Bills of Materials, and REST API integrations.",
+      "icon": "Workflow"
+    },
+    {
+      "_id": "milestone-4",
+      "order": 4,
+      "title": "Capstone Implementation",
+      "description": "Deliver an end-to-end ERPNext deployment or custom Frappe application reviewed for real-world readiness.",
+      "icon": "Layers"
+    },
+    {
+      "_id": "milestone-5",
+      "order": 5,
+      "title": "Career & Interview Readiness",
+      "description": "Refine your project portfolio, technical resume, and scenario walkthroughs for industry interviews.",
+      "icon": "Compass"
+    }
+  ],
+  "courses": [
+    {
+      "_id": "course-erpnext-functional",
+      "slug": "erpnext-functional-learning",
+      "title": "ERPNext Functional Learning",
+      "imageUrl": "/src/assets/images/course_erpnext_functional_1797411523485.jpg",
+      "shortDescription": "Master end-to-end business process mapping, core ERPNext modules, financial accounting, supply chain configuration, and client implementation workflows.",
+      "fullDescription": "The ERPNext Functional Learning programme equips aspiring functional consultants, business analysts, and operations professionals to translate real organizational requirements into structured ERPNext configurations. You will work directly on live instances covering company setup, chart of accounts, procurement-to-pay, order-to-cash, inventory valuation, manufacturing, HR & payroll, and role-based permissions.",
+      "duration": "8 Weeks",
+      "trainingHours": "64 Training Hours",
+      "format": "Instructor-Led Live + Practical Labs",
+      "highlights": [
+        "End-to-end Procurement-to-Pay and Order-to-Cash setup",
+        "Chart of Accounts, Cost Centers, and Tax Templates",
+        "Multi-warehouse Inventory, Batch/Serial, and Stock Valuation",
+        "Custom Print Formats, Workflows, and Role Permissions",
+        "Data Migration Templates and Client UAT Documentation"
+      ],
+      "objectives": [
+        "Analyze business workflows and map them accurately to standard ERPNext modules.",
+        "Configure multi-company accounting, tax rules, payment reconciliations, and financial reports.",
+        "Design warehouse hierarchies, reorder levels, Bills of Materials, and production work orders.",
+        "Implement no-code customizations including Custom Fields, Client Scripts, Workflows, and Dashboards.",
+        "Plan and execute data imports, user training, and go-live readiness checklists."
+      ],
+      "curriculum": [
+        {
+          "moduleNumber": "01",
+          "title": "ERP Foundations & System Architecture",
+          "topics": [
+            "ERPNext workspace, Desk navigation, and DocType concepts",
+            "Company creation, fiscal years, naming series, and user roles",
+            "Role Permissions Manager and document-level security"
+          ]
+        },
+        {
+          "moduleNumber": "02",
+          "title": "Buying, Selling & CRM Workflows",
+          "topics": [
+            "Lead to Opportunity, Quotation, Sales Order, and Delivery Note",
+            "Material Request, Supplier Quotation, Purchase Order, and Purchase Receipt",
+            "Pricing rules, item variants, and drop-shipping flows"
+          ]
+        },
+        {
+          "moduleNumber": "03",
+          "title": "Accounting, Taxation & Financial Reporting",
+          "topics": [
+            "Chart of Accounts, Cost Centers, and Accounting Dimensions",
+            "Sales/Purchase Invoices, Payment Entries, and Bank Reconciliation",
+            "Tax templates, asset management, and Balance Sheet / P&L analysis"
+          ]
+        },
+        {
+          "moduleNumber": "04",
+          "title": "Inventory & Manufacturing Operations",
+          "topics": [
+            "Warehouse trees, stock reconciliation, FIFO & Moving Average valuation",
+            "Batch and serial number traceability",
+            "Multi-level BOM, Workstations, Routing, and Work Order execution"
+          ]
+        },
+        {
+          "moduleNumber": "05",
+          "title": "No-Code Customization & Implementation Lifecycle",
+          "topics": [
+            "Customize Form, Print Format Builder, and Notification Alerts",
+            "Multi-stage Approval Workflows and Report Builder",
+            "Data Import Tool, UAT scripts, and capstone business deployment"
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "title": "Multi-Branch Retail & Distribution Setup",
+          "description": "Configure a multi-warehouse trading company with automated reorder alerts, supplier pricing rules, GST/tax ledgers, and inter-branch stock transfers."
+        },
+        {
+          "title": "Discrete Manufacturing Implementation Case",
+          "description": "Model a multi-level Bill of Materials, workstation operations, subcontracting flow, and custom approval workflow for purchase orders above threshold limits."
+        }
+      ],
+      "isPublished": true
+    },
+    {
+      "_id": "course-erpnext-development",
+      "slug": "erpnext-development-programme",
+      "title": "ERPNext Development Programme",
+      "imageUrl": "/src/assets/images/course_erpnext_development_1797411522934.jpg",
+      "shortDescription": "Build custom Frappe applications, Python DocType controllers, JavaScript client extensions, REST APIs, and automated workflows for ERPNext.",
+      "fullDescription": "The ERPNext Development Programme is designed for developers and technical engineers who want to build, extend, and integrate enterprise applications on the Frappe Framework and ERPNext. Starting from Bench setup and MariaDB fundamentals, you will progress through custom DocTypes, server-side Python hooks, Frappe JS APIs, Script Reports, background jobs, and REST integrations.",
+      "duration": "10 Weeks",
+      "trainingHours": "80 Training Hours",
+      "format": "Live Coding Sessions + Git Project Reviews",
+      "highlights": [
+        "Frappe Bench environment, site management, and app scaffolding",
+        "Custom DocTypes, Child Tables, and Naming Controllers",
+        "Python Document Lifecycle Hooks, Whitelisted APIs, and Background Jobs",
+        "Client Scripts, Form Events, and Jinja Print Templates",
+        "Query & Script Reports, Webhooks, and External API Integrations"
+      ],
+      "objectives": [
+        "Provision and manage local and staging Frappe Bench environments cleanly.",
+        "Architect modular custom Frappe apps with version-controlled fixtures and migrations.",
+        "Write clean Python controller methods, doc_events hooks, and scheduled background tasks.",
+        "Extend ERPNext Desk forms and list views using Frappe JavaScript APIs.",
+        "Design secure REST endpoints, webhooks, and custom SQL/Script reports."
+      ],
+      "curriculum": [
+        {
+          "moduleNumber": "01",
+          "title": "Frappe Architecture & Bench Setup",
+          "topics": [
+            "Frappe Framework MVC/metadata architecture and Bench CLI",
+            "Site creation, MariaDB & Redis roles, and custom app scaffolding",
+            "Git workflows, patches, and schema migrations"
+          ]
+        },
+        {
+          "moduleNumber": "02",
+          "title": "DocTypes, Metadata & Server Controllers",
+          "topics": [
+            "Standard, Child, and Single DocTypes with field permissions",
+            "Python Document class lifecycle (validate, on_submit, on_cancel)",
+            "Database API (frappe.db, Query Builder) and server-side validations"
+          ]
+        },
+        {
+          "moduleNumber": "03",
+          "title": "Client Scripting & Desk UI Extensions",
+          "topics": [
+            "Frappe Form API (frappe.ui.form.on), dynamic queries, and custom buttons",
+            "Dialog boxes, frappe.call asynchronous workflows, and List View customizations",
+            "Custom Jinja Print Formats and Web Pages"
+          ]
+        },
+        {
+          "moduleNumber": "04",
+          "title": "Extending Core ERPNext & Background Processing",
+          "topics": [
+            "hooks.py overrides, doc_events, and scheduler_events",
+            "Enqueueing long-running jobs with Redis RQ workers",
+            "Fixtures export/import for repeatable deployments"
+          ]
+        },
+        {
+          "moduleNumber": "05",
+          "title": "APIs, Custom Reports & Automated Testing",
+          "topics": [
+            "REST API token auth, whitelisted endpoints, and webhook handlers",
+            "Building Python Script Reports with dynamic filters and charts",
+            "Writing Frappe unit tests and deployment readiness"
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "title": "Custom Warranty & Service Claims Frappe App",
+          "description": "Develop a standalone Frappe app integrated with ERPNext Serial Numbers and Sales Invoices, featuring lifecycle hooks, SLA scheduler alerts, and a Script Report."
+        },
+        {
+          "title": "E-Commerce Order Sync & REST Integration Service",
+          "description": "Build a bi-directional webhook and REST API bridge that validates incoming order payloads, queues background stock reservations, and posts payment reconciliation entries."
+        }
+      ],
+      "isPublished": true
+    }
+  ],
+  "enquiryFormConfig": {
+    "heading": "Programme Enquiry",
+    "subheading": "Share your background and learning goals. An academic coordinator will review your enquiry and follow up with syllabus details and upcoming cohort schedules.",
+    "submitButtonLabel": "Submit Enquiry",
+    "privacyPolicyText": "I consent to NexLearn storing and reviewing my enquiry details solely for programme guidance and admission communication.",
+    "commonFields": [
+      {
+        "name": "fullName",
+        "label": "Full Name",
+        "type": "text",
+        "placeholder": "Enter your full name",
+        "required": true,
+        "visible": true,
+        "order": 1
+      },
+      {
+        "name": "email",
+        "label": "Email Address",
+        "type": "email",
+        "placeholder": "you@example.com",
+        "required": true,
+        "visible": true,
+        "order": 2
+      },
+      {
+        "name": "phone",
+        "label": "Phone / WhatsApp Number",
+        "type": "tel",
+        "placeholder": "+91 98450 00000",
+        "required": true,
+        "visible": true,
+        "order": 3
+      },
+      {
+        "name": "interestedCourseId",
+        "label": "Interested Programme",
+        "type": "select",
+        "placeholder": "Select a programme",
+        "required": true,
+        "visible": true,
+        "order": 4
+      },
+      {
+        "name": "currentStatus",
+        "label": "Current Status",
+        "type": "select",
+        "placeholder": "Select your current status",
+        "options": ["Student", "Working Professional", "Not Currently Working"],
+        "required": true,
+        "visible": true,
+        "order": 5
+      },
+      {
+        "name": "additionalMessage",
+        "label": "Additional Message",
+        "type": "textarea",
+        "placeholder": "Share any specific questions about syllabus, schedule, or career goals (optional)",
+        "required": false,
+        "visible": true,
+        "order": 6
+      }
+    ],
+    "conditionalGroups": {
+      "Student": [
+        {
+          "name": "currentQualification",
+          "label": "Current Qualification / Course",
+          "type": "text",
+          "placeholder": "e.g., B.Tech Computer Science, B.Com, MBA",
+          "required": true,
+          "visible": true,
+          "order": 1
+        },
+        {
+          "name": "collegeInstitution",
+          "label": "College / Institution",
+          "type": "text",
+          "placeholder": "Enter your college or university name",
+          "required": true,
+          "visible": true,
+          "order": 2
+        },
+        {
+          "name": "currentYearSemester",
+          "label": "Current Year / Semester",
+          "type": "text",
+          "placeholder": "e.g., 3rd Year / Semester 6",
+          "required": true,
+          "visible": true,
+          "order": 3
+        },
+        {
+          "name": "expectedGraduationYear",
+          "label": "Expected Graduation Year",
+          "type": "text",
+          "placeholder": "e.g., 2027",
+          "required": true,
+          "visible": true,
+          "order": 4
+        }
+      ],
+      "Working Professional": [
+        {
+          "name": "currentJobPosition",
+          "label": "Current Job Position",
+          "type": "text",
+          "placeholder": "e.g., Accounts Executive, Software Developer",
+          "required": true,
+          "visible": true,
+          "order": 1
+        },
+        {
+          "name": "company",
+          "label": "Company / Organization",
+          "type": "text",
+          "placeholder": "Enter your current company name",
+          "required": true,
+          "visible": true,
+          "order": 2
+        },
+        {
+          "name": "industry",
+          "label": "Industry",
+          "type": "text",
+          "placeholder": "e.g., Manufacturing, IT Services, Retail",
+          "required": true,
+          "visible": true,
+          "order": 3
+        },
+        {
+          "name": "workExperience",
+          "label": "Work Experience",
+          "type": "text",
+          "placeholder": "e.g., 3 years",
+          "required": true,
+          "visible": true,
+          "order": 4
+        },
+        {
+          "name": "skills",
+          "label": "Current Skills",
+          "type": "text",
+          "placeholder": "e.g., Python, SQL, Accounting, Supply Chain",
+          "required": false,
+          "visible": true,
+          "order": 5
+        }
+      ],
+      "Not Currently Working": [
+        {
+          "name": "highestQualification",
+          "label": "Highest Qualification",
+          "type": "text",
+          "placeholder": "e.g., Bachelor's Degree, Master's Degree",
+          "required": true,
+          "visible": true,
+          "order": 1
+        },
+        {
+          "name": "latestCourseStudied",
+          "label": "Latest Course / Degree Studied",
+          "type": "text",
+          "placeholder": "e.g., B.E. Information Science, M.Com",
+          "required": true,
+          "visible": true,
+          "order": 2
+        },
+        {
+          "name": "institution",
+          "label": "Institution",
+          "type": "text",
+          "placeholder": "Enter your university or institution",
+          "required": true,
+          "visible": true,
+          "order": 3
+        },
+        {
+          "name": "yearCompleted",
+          "label": "Year Completed",
+          "type": "text",
+          "placeholder": "e.g., 2025",
+          "required": true,
+          "visible": true,
+          "order": 4
+        },
+        {
+          "name": "optionalSkills",
+          "label": "Existing Skills (Optional)",
+          "type": "text",
+          "placeholder": "e.g., Tally, Excel, Python basics",
+          "required": false,
+          "visible": true,
+          "order": 5
+        }
+      ]
+    }
+  }
+}
