@@ -85,3 +85,4 @@ export function Navbar({ brandName }) {
     </div>)}
   </header>);
 }
+
